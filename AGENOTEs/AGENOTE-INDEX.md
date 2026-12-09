@@ -1,3 +1,13 @@
+---
+centers:
+  research: []
+  tasks: []
+  agenda: []
+  versions: []
+---
+
+> 專案維持 paused；v0.8.0 與 WORK-INDEX.md 原暫停記錄保留，不是自動執行入口。只有使用者明確恢復才啟動工作或心跳。
+
 # AGENOTE 索引
 
 | 文件ID | 標題 | 父文件 | 相關文件 | 標籤 | 前版 | 後續 | 建立日 |

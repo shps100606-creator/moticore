@@ -142,7 +142,7 @@
 
 | From | To | 關係／原因 | Interface／evidence |
 |---|---|---|---|
-| `AUTO-01` | `AGENT-01` | runner 啟動代理，但 pause authority 優先 | workflow command、CLAUDE.md |
+| `AUTO-01` | `AGENT-01` | runner 啟動代理，但 pause authority 優先 | workflow command、AGENTS.md |
 | `AGENT-01` | `CORE-01` | 載入不可自行改寫的 motive／guardrails | `agent/loader.py` |
 | `AGENT-01` | `IO-01` | 取得 bounded external／repo context | preprocessor／issues／reader APIs |
 | `AGENT-01` | `MEM-01` | 讀近期脈絡並保存 action／cursor | `agent/memory.py` |
@@ -153,3 +153,10 @@
 - 更新觸發：agent entry、模型／輸出 contract、core authority path、外部 API、memory schema、workflow trigger／permission 或 web publish boundary 改變。
 - 最小檢查：所有 paths／symbols 存在；Python import／fixture tests；web build；workflow permissions 與 pause 狀態人工核對。
 - Runtime／production 未驗證項：本次未啟用 heartbeat、未執行 provider／GitHub 寫入、未宣稱公開網站已部署。
+
+## 代理與治理入口
+
+- `AGENTS.md` 是唯一 instruction／版本狀態正本；`CLAUDE.md` 只有 `@AGENTS.md`，不擁有 state 或業務責任。
+- `AGENOTEs/AGENOTE-INDEX.md` frontmatter `centers` 是工作入口；project VP／WN 保有原狀態與驗收 gate。
+- 共用 framework：`shps100606-creator/claude-skills` @ `agenote-6.1`（`cd43e0ea577dbc364427a8966aa3b26adbf48d11`）；discovery／registry 在共用 repo，不複製能力正文。
+- 此治理邊界查核基底：`327cfe35ef5ad141d43656263c3f4a19cc371b3f`，2026-12-09；只核對入口與文件 locator，未重驗所有應用模組或 Production。
