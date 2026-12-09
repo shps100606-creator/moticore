@@ -58,7 +58,7 @@
 ```
 moticore/
 ├── README.md                 ← 本文件（快速定向）
-├── CLAUDE.md                 ← 代理行為守則
+├── AGENTS.md                 ← 代理行為守則
 ├── OVERVIEW.md               ← 系統架構完整說明與規劃
 ├── CHANGELOG.md              ← 版本紀錄
 ├── _docs/
